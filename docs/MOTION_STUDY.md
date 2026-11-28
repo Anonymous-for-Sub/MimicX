@@ -17,6 +17,7 @@ full-horizon metrics are not replaced by common-prefix errors.
 - [All task-level measurements](assets/results/motion-study/all_tasks.csv)
 - [Four-method metrics and definitions](assets/results/motion-study/four_methods.md)
 - [Measured training-phase costs](assets/results/motion-study/native_phase_costs.csv)
+- [Prepare the matched-budget reproduction](CONFIRMATION.md)
 
 The displayed four-method clips use a shared fixed camera and full reference
 clock. Each is one nominal execution; aggregate reductions use all six native

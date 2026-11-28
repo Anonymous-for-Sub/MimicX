@@ -234,7 +234,7 @@ class ClosedLoopCoordinator:
                     "--base-checkpoint",
                     str(self._incumbent_checkpoint()),
                     "--load-run",
-                    self.manifest.task.load_run,
+                    self._incumbent_load_run(),
                     "--train-iters",
                     str(self.manifest.search.train_iterations),
                     "--num-envs",

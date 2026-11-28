@@ -81,6 +81,9 @@ Physics training and evaluation additionally use the
 | **Continue or record a policy** | Use [checkpoint continuation](docs/CONTINUATION.md) and [camera/contact-aware recording](docs/RECORDING_AND_CONTACT.md). |
 | **Learn a skill from a new video** | Follow [video reconstruction, retargeting and tracking](docs/QUICKSTART.md). |
 | **Refine an existing policy** | Create a manifest and [run or resume AutoRefine](docs/QUICKSTART.md#autorefine). |
+| **Inspect refinement on CPU** | Run the [two-round walkthrough](docs/QUICKSTART.md#cpu-walkthrough) to see how repeated execution selects the next training checkpoint. |
+| **Reproduce the 12-motion comparison** | Follow the [matched-budget protocol](docs/CONFIRMATION.md) for preparation, continuation and held-out evaluation. |
+| **Check HLoop decisions on CPU** | [Compare scheduling modes on the same workload](docs/HLOOP.md#cpu-parity-check). |
 | **Reproduce the paper protocols** | Prepare the inputs using the [reproduction guide](docs/REPRODUCIBILITY.md). |
 
 GPU entry points use the compute allocation provided by your environment.
@@ -135,6 +138,7 @@ release uses local artifact paths and omits public hosting account identities.
 | Directory | Purpose |
 | :--- | :--- |
 | `mimicx/refinement/` | Diagnosis-conditioned search, verification and persistent state |
+| `mimicx/experiments/` | Matched motion-study execution and baseline evaluation |
 | `mimicx/runtime/` | Dependency-aware execution and parity checks |
 | `mimicx/adapters/` | Motion-format bridge |
 | `mimicx/evaluation/` | Metric reduction and experiment evidence utilities |

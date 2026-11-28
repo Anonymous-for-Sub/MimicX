@@ -17,6 +17,7 @@ identity are separate from measured results, which live in the website only.
 | Task-aware refinement | Diagnosis, proposals, coordinator, objective/curriculum overlay | Motion and current policy |
 | Repeated execution gate | Verification, accept/protect persistence and resume tests | Recorded or newly generated rollout telemetry |
 | Four-task controlled study | `mimicx/configs/paper/core_inputs.json`, four method YAMLs, matrix/configuration scripts | Exact registered input bundle described below |
+| Matched-budget 12-motion study | [Confirmation protocol](CONFIRMATION.md), input validators, frozen preparation and collection scripts | Authorized robot motion references and the pinned tracking runtime |
 | HLoop workload | Real fixed-policy benchmark generator, three executors, report selector | Four registered fixed policies from the same input bundle |
 | SONIC comparison | Motion-format bridge and common metric adapters | Upstream SONIC runtime/weights and deployment records; its machine-specific launcher is not released |
 | Additional video and motion breadth | General task/comparison entry points and website evidence | Authorized source clips/motions and task warmstarts; these are not part of the core input bundle |
