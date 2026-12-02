@@ -10,7 +10,6 @@
   <a href="https://anonymous-for-sub.github.io/MimicX/"><img src="https://img.shields.io/badge/Project-Website-D45B4C?style=flat-square" alt="Project website" height="23"></a>
   <a href="docs/ARTIFACTS.md"><img src="https://img.shields.io/badge/Review-Policies-D45B4C?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face policies" height="23"></a>
   <a href="docs/ARTIFACTS.md"><img src="https://img.shields.io/badge/Review-Assets-3B78A8?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face assets" height="23"></a>
-  <a href="https://example.com"><img src="https://img.shields.io/badge/Paper-Source-7A7F87?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Paper source" height="23"></a>
 </p>
 <p>
   <a href="https://github.com/Anonymous-for-Sub/MimicX/actions/workflows/tests.yml"><img src="https://github.com/Anonymous-for-Sub/MimicX/actions/workflows/tests.yml/badge.svg?branch=main" alt="CPU tests" height="20"></a>
@@ -55,6 +54,13 @@ the training and selection procedure; the [project website](https://anonymous-fo
 contains the visual comparisons and numerical results.
 
 ## Quickstart
+
+**Reproduce the paper numbers without training.** From the repository root, run
+`python3 scripts/paper_evidence.py`. It reads the released study tables, prints
+completion for all four methods, and compares nominal world-space error at
+matched completion. It also shows real accepted and protected policies, including
+the two higher-reward candidates rejected for earlier failure.
+[Data and decision rule](docs/METHOD.md#replaying-the-evidence).
 
 ### Install the core package
 

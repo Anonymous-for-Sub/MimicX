@@ -105,7 +105,10 @@ def test_static_hero_clean_workflow_and_four_result_plots():
     assert '<video' not in hero
     assert 'id="hero-image"' in hero
     assert 'id="method-overview"' in source
-    assert source.count('data-plot=') == 5
+    primary = source.split('class="rx-plot-grid">', 1)[1].split('<div class="rx-table-heading">', 1)[0]
+    assert primary.count('data-plot=') == 5 and 'data-plot="matched-world"' in primary
+    history = source.split('class="rx-data history-evidence"', 1)[1].split('</details>', 1)[0]
+    assert 'data-plot="direct-tennis"' in history and 'direct-tennis' not in primary
     assert 'Inspect the method. Run the loop.' not in source
     assert 'hero-video' not in (WEBSITE / 'assets/js/mimicx.js').read_text()
     for name in ('stage-human.png', 'stage-world.png', 'stage-reference.png'):
@@ -145,9 +148,10 @@ def test_author_brand_and_favicons():
 def test_rebuild_preserves_approved_hero_and_footer():
     source = (WEBSITE / 'index.html').read_text()
     for start, end, expected in (
-        ('<footer', '</footer>', '5225795c2792912d9b1e1f5636b5950369cba7aaf09ac2f84d517914dbd886cb'),
+        ('<footer', '</footer>', '152239a15d254687148d4d17cd0cafd1f313fd29548f8f4ee54b1bd4104208a0'),
     ):
         section = source.split(start, 1)[1].split(end, 1)[0]
+        assert 'href="#motion-study">Study' in section and 'example.com' not in source
         assert hashlib.sha256(section.encode()).hexdigest() == expected
 
 
